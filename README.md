@@ -55,7 +55,9 @@ projects and understanding how things actually work.
 - MuJoCo
 - LIBERO
 - LeRobot
-- Vision-Language-Action Models
+- SmolVLA
+- X-VLA
+- ROS 2 
 
 ---
 
